@@ -8,7 +8,7 @@
        },
        "name": "Waffle with Berries",
        "category": "Waffle",
-       "price": 6.50
+       "price": "$6.50"
     },
     {
         "image": {
@@ -96,6 +96,6 @@
         },
         "name": "Vanilla Panna Cotta",
         "category": "Panna Cotta",
-        "price": 6.50
+        "price": "$6.50"
      }
 ]
