@@ -1,24 +1,44 @@
-const card = {
-  image: "../assets/images/image-waffle-desktop.jpg",
-  category: "Waffle",
-  title: "Waffle with Berries",
-  price: "$6.50",
-  iconCart: "../assets/images/icon-add-to-cart.svg",
-  titleAddItem: "Add to Cart",
+import {
+  categoryCard,
+  imageCard,
+  iconCartCard,
+  priceCard,
+  titleAddItemCard,
+  titleCard,
+} from "../script/Constants.js";
+
+class Card {
+  constructor(image, iconImage, textAddCart, category, title, price) {
+    this._image = image;
+    this._iconImage = iconImage;
+    this._textAddCart = textAddCart;
+    this._category = category;
+    this._title = title;
+    this._price = price;
+  }
+  render() {
+    imageCard.src = this._image;
+    iconCartCard.src = this._iconImage;
+    titleAddItemCard.textContent = this._textAddCart;
+    categoryCard.textContent = this._category;
+    titleCard.textContent = this._title;
+    priceCard.textContent = this._price;
+  }
+}
+
+const cards = {
+  cardWaffle: {
+    image: "../assets/images/image-waffle-desktop.jpg",
+    category: "Waffle",
+    title: "Waffle with Berries",
+    price: "$6.50",
+    iconCart: "../assets/images/icon-add-to-cart.svg",
+    titleAddItem: "Add to Cart",
+  },
 };
 
-const { image, category, title, price, iconCart, titleAddItem } = card;
+const { image, category, title, price, iconCart, titleAddItem } =
+  cards.cardWaffle;
 
-const imageCard = document.querySelector(".grid__card-image");
-const iconCartCard = document.querySelector(".grid__icon-cart");
-const titleAddItemCard = document.querySelector(".grid__title-addItem");
-const categoryCard = document.querySelector(".grid__card-category");
-const titleCard = document.querySelector(".grid__card-title");
-const priceCard = document.querySelector(".grid__card-price");
-
-imageCard.src = image;
-iconCartCard.src = iconCart;
-titleAddItemCard.textContent = titleAddItem;
-categoryCard.textContent = category;
-titleCard.textContent = title;
-priceCard.textContent = price;
+const item = new Card(image, iconCart, titleAddItem, category, title, price);
+item.render();
