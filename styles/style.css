@@ -1,19 +1,9 @@
+body {
+  font-family: "RedHatText";
+  font-weight: 600;
+}
+
 .title {
-}
-
-.grid {
-}
-
-.grid__item-Card {
-}
-
-.grid__card-image {
-}
-
-.grid__card-category {
-}
-
-.grid__card-title {
 }
 
 .cart-list {
@@ -26,4 +16,9 @@
 
 .attribution a {
   color: hsl(228, 45%, 44%);
+}
+
+.grid__icon-cart,
+.grid__title-addItem {
+  margin: 0;
 }

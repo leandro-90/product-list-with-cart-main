@@ -1,126 +1,126 @@
-# Frontend Mentor - Product list with cart solution
+# Frontend Mentor - Solução para lista de produtos com carrinho
 
-This is a solution to the [Product list with cart challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/product-list-with-cart-5MmqLVAp_d). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+Esta é uma solução para o desafio [Lista de produtos com carrinho (Product list with cart)](https://www.frontendmentor.io/challenges/product-list-with-cart-5MmqLVAp_d) do Frontend Mentor. Os desafios do Frontend Mentor ajudam você a aprimorar suas habilidades de programação por meio da criação de projetos realistas.
 
-## Table of contents
+## Sumário
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
+- [Visão geral](#visão-geral)
+- [O desafio](#o-desafio)
+- [Captura de tela](#captura-de-tela)
+- [Links](#links)
+- [Meu processo](#meu-processo)
+- [Tecnologias utilizadas](#tecnologias-utilizadas)
+- [O que aprendi](#o-que-aprendi)
+- [Desenvolvimento contínuo](#desenvolvimento-contínuo)
+- [Recursos úteis](#recursos-úteis)
+- [Colaboração com IA](#colaboração-com-ia)
+- [Autor](#autor)
+- [Agradecimentos](#agradecimentos)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+**Nota: Exclua esta observação e atualize o sumário com base nas seções que você mantiver.**
 
-## Overview
+## Visão geral
 
-### The challenge
+### O desafio
 
-Users should be able to:
+Os usuários devem ser capazes de:
 
-- Add items to the cart and remove them
-- Increase/decrease the number of items in the cart
-- See an order confirmation modal when they click "Confirm Order"
-- Reset their selections when they click "Start New Order"
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+- Adicionar itens ao carrinho e removê-los
+- Aumentar ou diminuir a quantidade de itens no carrinho
+- Visualizar um modal de confirmação de pedido ao clicar em "Confirmar Pedido" ("Confirm Order")
+- Reiniciar suas seleções ao clicar em "Iniciar Novo Pedido" ("Start New Order")
+- Visualizar o layout ideal da interface, adaptado ao tamanho da tela do dispositivo utilizado
+- Observar os estados de _hover_ (passar o mouse) e _focus_ (foco) em todos os elementos interativos da página
 
-### Screenshot
+### Captura de tela
 
 ![](./screenshot.jpg)
 
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
+Adicione uma captura de tela da sua solução. A maneira mais fácil de fazer isso é usar o navegador Firefox para visualizar seu projeto, clicar com o botão direito na página e selecionar "Capturar tela" ("Take a Screenshot"). Você pode optar por uma captura de tela da página inteira ou uma versão recortada, dependendo da extensão da página. Se a página for muito longa, talvez seja melhor recortá-la.
 
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
+Alternativamente, você pode utilizar uma ferramenta como o [FireShot](https://getfireshot.com/) para realizar a captura. O FireShot oferece uma opção gratuita, portanto, não é necessário comprá-lo. Em seguida, recorte, otimize ou edite sua imagem como desejar, adicione-a ao seu projeto e atualize o caminho do arquivo na imagem acima.
 
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+**Observação: exclua esta nota e os parágrafos acima ao adicionar sua captura de tela. Se preferir não incluir uma captura de tela, sinta-se à vontade para remover toda esta seção.**
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- URL da solução: [Adicione a URL da solução aqui](https://your-solution-url.com)
+- URL do site em funcionamento: [Adicione a URL do site em funcionamento aqui](https://your-live-site-url.com)
 
-## My process
+## Meu processo
 
-### Built with
+### Tecnologias utilizadas
 
-- Semantic HTML5 markup
-- CSS custom properties
+- Marcação HTML5 semântica
+- Propriedades personalizadas de CSS (variáveis ​​CSS)
 - Flexbox
 - CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+- Fluxo de trabalho _mobile-first_ (focado em dispositivos móveis)
+- [React](https://reactjs.org/) – Biblioteca JavaScript
+- [Next.js](https://nextjs.org/) – Framework React
+- [Styled Components](https://styled-components.com/) – Para estilização
 
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+**Observação: estes são apenas exemplos. Exclua esta nota e substitua a lista acima pelas tecnologias que você utilizou.**
 
-### What I learned
+### O que aprendi
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+Use esta seção para recapitular alguns dos principais aprendizados obtidos durante o desenvolvimento deste projeto. Escrever sobre eles e incluir exemplos de código das partes que você deseja destacar é uma excelente maneira de consolidar seu próprio conhecimento.
 
-To see how you can add code snippets, see below:
+Veja abaixo como adicionar trechos de código:
 
 ```html
-<h1>Some HTML code I'm proud of</h1>
+<h1>Um código HTML do qual me orgulho</h1>
 ```
+
 ```css
 .proud-of-this-css {
   color: papayawhip;
 }
 ```
+
 ```js
 const proudOfThisFunc = () => {
-  console.log('🎉')
-}
+  console.log("🎉");
+};
 ```
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+Se precisar de mais ajuda com a sintaxe Markdown, recomendamos consultar o [The Markdown Guide](https://www.markdownguide.org/) para saber mais.
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+**Observação: exclua esta nota e o conteúdo desta seção, substituindo-os pelos seus próprios aprendizados.**
 
-### Continued development
+### Desenvolvimento contínuo
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+Use esta seção para descrever áreas nas quais você pretende continuar focando em projetos futuros. Podem ser conceitos com os quais você ainda não se sente totalmente à vontade, ou técnicas que considerou úteis e que deseja aprimorar e aperfeiçoar.
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+**Observação: Exclua esta nota e o conteúdo desta seção, substituindo-os pelos seus próprios planos para o seu desenvolvimento contínuo.**
 
-### Useful resources
+### Recursos úteis
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+- [Recurso de exemplo 1](https://www.example.com) – Isso me ajudou por tal motivo (XYZ). Gostei muito deste padrão e pretendo utilizá-lo daqui para frente.
+- [Recurso de exemplo 2](https://www.example.com) – Este é um artigo excelente que me ajudou, finalmente, a compreender o conceito XYZ. Recomendo a qualquer pessoa que ainda esteja aprendendo sobre esse assunto.
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+**Observação: Exclua esta nota e substitua a lista acima por recursos que foram úteis para você durante o desafio. Eles podem ser valiosos para outras pessoas que consultarem sua solução, ou para você mesmo, caso retome este projeto no futuro.**
 
-### AI Collaboration
+### Colaboração com IA
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
+Descreva como você utilizou ferramentas de IA (se foi o caso) durante o desenvolvimento deste projeto. Isso ajuda a demonstrar sua capacidade de trabalhar de forma eficaz com assistentes de IA.
 
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
+- Quais ferramentas você utilizou (por exemplo: ChatGPT, Claude, GitHub Copilot)?
+- Como você as utilizou (por exemplo: para depuração de código, geração de estruturas básicas/boilerplate, ou brainstorming de soluções)?
+- O que funcionou bem? O que não funcionou?
 
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+**Observação: Exclua esta nota e o conteúdo acima caso não tenha utilizado IA, ou substitua pelo seu próprio relato de experiência.**
 
-## Author
+## Autor(a)
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Site – [Adicione seu nome aqui](https://www.your-site.com)
+- Frontend Mentor – [@seu-nome-de-usuario](https://www.frontendmentor.io/profile/yourusername)
+- Twitter – [@seu-nome-de-usuario](https://www.twitter.com/yourusername)
 
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
+**Observação: Exclua esta nota e adicione, remova ou edite as linhas acima conforme necessário.**
 
-## Acknowledgments
+## Agradecimentos
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
+Aqui é o espaço para mencionar e agradecer a todos que ajudaram você neste projeto. Talvez você tenha trabalhado em equipe ou se inspirado na solução de outra pessoa; este é o lugar ideal para dar o devido crédito a elas.
 
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+**Observação: exclua este aviso e edite o conteúdo desta seção conforme necessário. Se você realizou este desafio sozinho(a), sinta-se à vontade para remover esta seção por completo.**
